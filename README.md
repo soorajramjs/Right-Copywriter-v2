@@ -13,6 +13,10 @@
 
 <img src="docs/assets/copywriter.png" alt="Right Copywriter: the copywriter tab" width="100%">
 
+> **Want the full code?** [Message me on LinkedIn](https://www.linkedin.com/in/sooraj-ram-4a206a162), more than happy to share it.<br>
+> I'd rather teach people than feed bots that copy code in bulk, some of it to train AI, and credit no one.<br>
+> So this came through my gateway: the idea is open to everyone, the code goes person to person.
+
 ## What is this
 
 A copywriting tool built on 62 principles of how people decide. You pick what you need, say the one thing it must get across,
